@@ -1,0 +1,484 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #e5e5e5;
+    overflow: hidden;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 280px;
+    background-color: #00008B;
+    color: white;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    border: 10px solid #000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo-icon {
+    font-size: 32px;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    flex: 1;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: background-color 0.3s;
+}
+
+.nav-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-item.active {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.nav-icon {
+    font-size: 18px;
+}
+
+.footer {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    font-size: 13px;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 25px;
+    background-color: #e5e5e5;
+    border-top: 10px solid #000;
+    border-right: 10px solid #000;
+    border-bottom: 10px solid #000;
+    overflow-y: auto;
+    height: 100vh;
+}
+
+.page-title {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+/* Stats Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    background-color: white;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stat-label {
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.stat-value {
+    font-size: 32px;
+    font-weight: bold;
+    color: #000;
+}
+
+/* Dashboard Grid */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    grid-auto-rows: minmax(150px, auto);
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 5px;
+}
+
+/* Workshop Card */
+.workshop-card {
+    grid-column: span 1;
+    grid-row: span 2;
+    background: linear-gradient(135deg, #ff1493, #ff69b4);
+    color: white;
+}
+
+.workshop-card .card-title {
+    color: white;
+}
+
+/* Weather Card */
+.weather-card {
+    grid-column: span 1;
+    background-color: white;
+    color: #333;
+}
+
+/* Time Card */
+.time-card {
+    grid-column: span 1;
+    background-color: white;
+    color: #333;
+}
+
+/* Trees Card */
+.trees-card {
+    grid-column: span 2;
+    background: linear-gradient(135deg, #7FBA00, #9ACD32);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.trees {
+    display: flex;
+    gap: 30px;
+}
+
+.tree {
+    font-size: 70px;
+}
+
+/* Status Card */
+.status-card {
+    grid-column: span 2;
+    background: linear-gradient(135deg, #FFD700, #FFA500, #FF4500);
+    color: black;
+}
+
+.status-card .card-title {
+    color: black;
+}
+
+/* Delivery Card */
+.delivery-card {
+    grid-column: span 1;
+    background-color: white;
+    color: #333;
+}
+
+/* Responsive Design */
+
+
+
+/* Tablets (768px - 1024px) */
+@media (max-width: 1024px) {
+    .sidebar {
+        width: 250px;
+        padding: 20px 15px;
+    }
+    
+    .logo {
+        font-size: 26px;
+        margin-bottom: 20px;
+    }
+    
+    .logo-icon {
+        font-size: 30px;
+    }
+    
+    .nav-item {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+    
+    .page-title {
+        font-size: 36px;
+        margin-bottom: 18px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        margin-bottom: 18px;
+    }
+    .workshop-card{
+        grid-row: 1/2;
+    }
+    .stat-card {
+        padding: 16px;
+    }
+    .trees-card{
+        grid-row: 2;
+        grid-column: 2/3;
+
+    }
+    .status-card{
+        grid-column: 1/2;
+        grid-row: 3/4;
+    }
+    .delivery-card{
+        grid-row: 3/4;
+    }
+    .stat-value {
+        font-size: 28px;
+    }
+    
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(6,1fr);
+        gap: 12px;
+    }
+    
+    .card {
+        padding: 18px;
+    }
+    
+    .card-title {
+        font-size: 18px;
+    }
+    
+    .card p {
+        font-size: 14px;
+    }
+    
+    .tree {
+        font-size: 55px;
+    }
+}
+
+/* Small tablets (600px - 768px) */
+@media (max-width: 768px) {
+    body {
+        overflow: auto;
+    }
+    
+    .container {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+        overflow: visible;
+    }
+    
+    .sidebar {
+        width: 100%;
+        padding: 15px;
+        border: none;
+        border-bottom: 5px solid #000;
+    }
+    
+    .nav-menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    
+    .nav-item {
+        flex: 1;
+        min-width: calc(50% - 4px);
+        justify-content: center;
+    }
+    
+    .footer {
+        margin-top: 12px;
+        padding-top: 12px;
+    }
+    
+    .main-content {
+        padding: 15px;
+        border: none;
+        border-top: 5px solid #000;
+        overflow-y: visible;
+        height: auto;
+    }
+    
+    .page-title {
+        font-size: 32px;
+        margin-bottom: 15px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+    
+    .stat-card {
+        padding: 15px;
+    }
+    
+    .stat-label {
+        font-size: 13px;
+    }
+    
+    .stat-value {
+        font-size: 26px;
+    }
+    
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        height: auto;
+    }
+    
+    .workshop-card,
+    .trees-card,
+    .status-card,
+    .delivery-card,
+    .weather-card,
+    .time-card {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+    
+    .card {
+        padding: 18px;
+    }
+    
+    .card-title {
+        font-size: 18px;
+    }
+    
+    .trees {
+        gap: 18px;
+    }
+    
+    .tree {
+        font-size: 45px;
+    }
+}
+
+/* Mobile devices (below 600px) */
+@media (max-width: 600px) {
+    body {
+        overflow: auto;
+    }
+    
+    .container {
+        height: auto;
+        min-height: 100vh;
+    }
+    
+    .sidebar {
+        padding: 15px;
+    }
+    
+    .logo {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+    
+    .logo-icon {
+        font-size: 28px;
+    }
+    
+    .nav-item {
+        padding: 10px;
+        font-size: 14px;
+        min-width: 100%;
+    }
+    
+    .main-content {
+        padding: 15px;
+        height: auto;
+    }
+    
+    .page-title {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+    
+    .stat-card {
+        padding: 15px;
+    }
+    
+    .stat-label {
+        font-size: 13px;
+    }
+    
+    .stat-value {
+        font-size: 24px;
+    }
+    
+    .dashboard-grid {
+        gap: 10px;
+    }
+    
+    .card {
+        padding: 18px;
+    }
+    
+    .card-title {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+    
+    .card p {
+        font-size: 14px;
+    }
+    
+    .trees {
+        gap: 15px;
+    }
+    
+    .tree {
+        font-size: 40px;
+    }
+}
